@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Playfair+Display:wght@400;700&display=swap');
+@font-face { font-family: 'Stick No Bills'; src: url('/assets/fonts/stick-no-bills-bold.ttf') format('truetype'); font-style: normal; font-weight: 700; font-display: swap; }
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "PT Sans", Arial, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-brand: "Stick No Bills", sans-serif;
+  --color-porten-black: #000000;
+  --color-porten-nav: #0f0f0f;
+  --color-porten-card: #191b1c;
+  --color-porten-muted: #969696;
+  --color-porten-light: #d0d0d0;
+}
+
+:root { font-family: var(--font-sans); color: #fff; background: #000; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; background: #000; }
+body { min-width: 320px; margin: 0; }
+button, a { -webkit-tap-highlight-color: transparent; }
+
+
