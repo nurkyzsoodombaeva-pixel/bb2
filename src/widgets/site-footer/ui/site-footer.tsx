@@ -1,9 +1,11 @@
+import { assetUrl } from '../../../shared/lib/asset-url'
+
 const categories = ['часы', 'браслеты', 'ремни', 'ювелирные изделия', 'запонки']
 
 export function SiteFooter() {
   return (
     <footer id="account">
-      <div className="relative -mt-[6px] min-h-[400px] bg-[url('/assets/footer.png')] bg-cover bg-center px-5 pb-16 pt-[74px] max-md:py-14">
+      <div className="relative -mt-[6px] min-h-[400px] bg-cover bg-center px-5 pb-16 pt-[74px] max-md:py-14" style={{ backgroundImage: `url("${assetUrl('footer.png')}")` }}>
         <div className="absolute inset-0 bg-[#0f0f0f]/50" />
         <div className="relative mx-auto grid max-w-[1110px] grid-cols-3 gap-[30px] max-md:grid-cols-1 max-md:gap-10">
           <section>
@@ -33,4 +35,7 @@ export function SiteFooter() {
     </footer>
   )
 }
+
+
+
 

@@ -1,6 +1,8 @@
+import { assetUrl } from '../../../shared/lib/asset-url'
+
 export function Hero() {
   return (
-    <section id="top" className="relative h-[810px] bg-[url('/assets/hero.png')] bg-cover bg-[center_42%] max-md:h-[620px] max-sm:h-[540px]">
+    <section id="top" className="relative h-[810px] bg-cover bg-[center_42%] max-md:h-[620px] max-sm:h-[540px]" style={{ backgroundImage: `url("${assetUrl('hero.png')}")` }}>
       <div className="absolute inset-0 bg-[#0f0f0f]/50" />
       <div className="relative mx-auto flex h-full max-w-[1110px] flex-col items-center px-5">
         <div className="mt-[160px] flex h-[320px] w-[320px] flex-col items-center justify-center border-4 border-white max-sm:mt-20 max-sm:h-[250px] max-sm:w-[250px]">
@@ -15,3 +17,6 @@ export function Hero() {
     </section>
   )
 }
+
+
+

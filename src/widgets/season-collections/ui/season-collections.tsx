@@ -1,7 +1,8 @@
+import { assetUrl } from '../../../shared/lib/asset-url'
 import { WatchCard } from '../../../entities/watch'
 
 function Divider({ className = '' }: { className?: string }) {
-  return <img src="/assets/line-2.svg" alt="" className={`h-px w-[120px] ${className}`} />
+  return <img src={assetUrl('line-2.svg')} alt="" className={`h-px w-[120px] ${className}`} />
 }
 
 export function SeasonCollections() {
@@ -15,7 +16,7 @@ export function SeasonCollections() {
             {[0, 1, 2].map((item) => <WatchCard key={item} />)}
           </div>
         </div>
-        <div className="relative flex h-[730px] items-end justify-center bg-[url('/assets/collection-new.png')] bg-cover bg-center pb-[100px] max-md:h-[540px]">
+        <div className="relative flex h-[730px] items-end justify-center bg-cover bg-center pb-[100px] max-md:h-[540px]" style={{ backgroundImage: `url("${assetUrl('collection-new.png')}")` }}>
           <div className="absolute inset-0 bg-[#0f0f0f]/50" />
           <div className="relative flex flex-col items-center">
             <h2 className="font-display text-[36px] font-bold uppercase max-sm:text-[28px]">Новая коллекция</h2>
@@ -25,7 +26,7 @@ export function SeasonCollections() {
         </div>
       </section>
       <section className="grid min-h-[600px] grid-cols-[963.01fr_956.99fr] max-lg:grid-cols-1">
-        <div className="relative min-h-[600px] bg-[url('/assets/collection-2018.png')] bg-cover bg-center max-lg:min-h-[420px]"><div className="absolute inset-0 bg-[#0f0f0f]/50" /></div>
+        <div className="relative min-h-[600px] bg-cover bg-center max-lg:min-h-[420px]" style={{ backgroundImage: `url("${assetUrl('collection-2018.png')}")` }}><div className="absolute inset-0 bg-[#0f0f0f]/50" /></div>
         <div className="flex h-[600px] flex-col items-center bg-black px-8 pt-[100px] text-center max-sm:h-auto max-sm:py-16">
           <h2 className="font-display text-[36px] uppercase max-sm:text-[28px]">Коллекция 2018</h2>
           <Divider className="mt-[35px]" />
@@ -38,6 +39,9 @@ export function SeasonCollections() {
     </>
   )
 }
+
+
+
 
 
 
